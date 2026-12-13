@@ -1,4 +1,4 @@
-# `.github` — Default Community Health Files
+# XiaoMa-77/.github
 
 This repository provides default community health files for repositories owned by [@XiaoMa-77](https://github.com/XiaoMa-77):
 
